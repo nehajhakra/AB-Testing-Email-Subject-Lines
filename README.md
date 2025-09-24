@@ -1,21 +1,15 @@
-📧 A/B Testing Email Subject Lines
+📧 Can a Single Email Subject Line Earn Lakhs? 💰
 
-Can a single word in your email really earn lakhs?
+Hi there! 👋 Ever wondered how one tiny change in your email could boost revenue by lakhs?
 
-This project explores a real-world A/B testing case study where an e-commerce brand tested two email subject lines:
+In this project, we ran a real A/B test on 10,000 customers:
 
-Version A: “Get 20% OFF your first order!”
+Version	Conversion Rate
+A: “Get 20% OFF your first order!”	12% ✅
+B: “Free shipping on your first order!”	9% ❌
 
-Version B: “Free shipping on your first order!”
+Impact: 150 extra purchases → ₹3,00,000 additional revenue from just 5,000 emails!
 
-Result: Version A boosted conversions from 9% → 12%, generating ₹3,00,000 extra revenue from 5,000 emails.
+💡 Try it yourself: What subject line would YOU test next?
 
-Key Takeaways:
-
-Small tweaks can have huge financial impact
-
-Data-driven decisions beat intuition
-
-A/B testing + stats = smarter marketing
-
-Check out the full analysis and methodology in this repo!
+🔗 Explore the full analysis, stats, and insights in this repo!
